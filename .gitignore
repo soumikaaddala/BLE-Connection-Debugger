@@ -1,0 +1,24 @@
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# Generated debugging logs
+*.log
+ble_events.jsonl
+
+# Generated reports
+ble_analysis_report.json
+ble_analysis_report.txt
+BLE_Debugging_Report.pdf
+
+# VS Code settings
+.vscode/
